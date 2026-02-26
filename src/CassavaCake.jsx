@@ -346,7 +346,7 @@ const css = `
 `;
 
 /* ── LOGO (base64 helper – we'll use the URL directly) ── */
-const LOGO_URL = "..."; // fallback
+ // fallback
 
 /* ── REVEAL HOOK ── */
 function useReveal(ref) {
