@@ -346,7 +346,7 @@ const css = `
 `;
 
 /* ── LOGO (base64 helper – we'll use the URL directly) ── */
-const LOGO_URL = "https://upload.wikimedia.org/wikipedia/commons/1/14/Cassava_cake.jpg"; // fallback
+const LOGO_URL = "..."; // fallback
 
 /* ── REVEAL HOOK ── */
 function useReveal(ref) {
@@ -699,13 +699,13 @@ export default function CassavaCakeApp() {
           <div className="section-rule light" />
           <p>Order now or message us on social media. We'd love to hear from you!</p>
           <div className="social-links">
-            <a href="https://facebook.com/daniel.torres.959682" target="_blank" rel="noopener" className="social-link">
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
               </svg>
               Facebook
             </a>
-            <a href="https://instagram.com/yourpage" target="_blank" rel="noopener" className="social-link">
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                 <rect x="2" y="2" width="20" height="20" rx="5" />
                 <circle cx="12" cy="12" r="4" />
@@ -713,7 +713,7 @@ export default function CassavaCakeApp() {
               </svg>
               Instagram
             </a>
-            <a href="https://wa.me/1234567890" target="_blank" rel="noopener" className="social-link">
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
                 <path d="M12 0C5.373 0 0 5.373 0 12c0 2.089.538 4.05 1.476 5.757L0 24l6.42-1.449C8.091 23.48 10.012 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.869 0-3.62-.498-5.13-1.37l-.369-.218-3.813.861.876-3.726-.24-.383C2.508 15.626 2 13.873 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
